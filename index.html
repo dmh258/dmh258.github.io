@@ -433,8 +433,8 @@ footer {
         <div><a href="https://github.com/dmh258" target="_blank" rel="noopener noreferrer">github.com/dmh258</a></div>
       </div>
       <div class="skill-row">
-        <span class="k">이력서</span>
-        <div><button type="button" class="btn-pdf" id="btn-pdf">이력서 다운로드</button></div>
+        <span class="k">포트폴리오</span>
+        <div><button type="button" class="btn-pdf" id="btn-pdf">다운로드</button></div>
       </div>
     </div>
   </section>
@@ -533,12 +533,12 @@ footer {
 })();
 
 // PDF 다운로드 — 브라우저 인쇄 대화상자에서 "PDF로 저장"을 고르게 한다.
-// 저장 파일명은 document.title을 따라가므로 인쇄 중에만 이력서용 제목으로 바꾼다.
+// 저장 파일명은 document.title을 따라가므로 인쇄 중에만 제목을 바꾼다.
 (function () {
   var btn = document.getElementById('btn-pdf');
   if (!btn) return;
   var real = document.title;
-  window.addEventListener('beforeprint', function () { document.title = '김동영_백엔드개발자'; });
+  window.addEventListener('beforeprint', function () { document.title = '김동영_포트폴리오'; });
   window.addEventListener('afterprint', function () { document.title = real; });
   btn.addEventListener('click', function () { window.print(); });
 })();
